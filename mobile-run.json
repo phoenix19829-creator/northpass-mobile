@@ -1,0 +1,721 @@
+{
+  "chrome": "159.0.8154.108",
+  "node": "v24.19.0",
+  "playwright": "1.62.1",
+  "rows": [
+    {
+      "width": 320,
+      "height": 568,
+      "first": {
+        "rev": 4,
+        "shift": 0,
+        "chosen": null,
+        "locked": false,
+        "points": 88,
+        "count": 1,
+        "route": 3,
+        "errors": 0
+      },
+      "blocked": {
+        "rev": 3,
+        "shift": 0,
+        "chosen": 0,
+        "locked": false,
+        "points": -25,
+        "count": 0,
+        "route": 1,
+        "errors": 1
+      },
+      "scores": [
+        668,
+        644,
+        656
+      ],
+      "arrivals": [
+        {
+          "shift": 0,
+          "train": 1,
+          "route": 2,
+          "score": 88
+        },
+        {
+          "shift": 0,
+          "train": 0,
+          "route": 3,
+          "score": 176
+        },
+        {
+          "shift": 0,
+          "train": 2,
+          "route": 4,
+          "score": 264
+        },
+        {
+          "shift": 0,
+          "train": 3,
+          "route": 1,
+          "score": 340
+        },
+        {
+          "shift": 0,
+          "train": 4,
+          "route": 3,
+          "score": 416
+        },
+        {
+          "shift": 0,
+          "train": 5,
+          "route": 4,
+          "score": 504
+        },
+        {
+          "shift": 0,
+          "train": 6,
+          "route": 2,
+          "score": 580
+        },
+        {
+          "shift": 0,
+          "train": 7,
+          "route": 1,
+          "score": 668
+        },
+        {
+          "shift": 1,
+          "train": 0,
+          "route": 4,
+          "score": 76
+        },
+        {
+          "shift": 1,
+          "train": 1,
+          "route": 1,
+          "score": 164
+        },
+        {
+          "shift": 1,
+          "train": 2,
+          "route": 2,
+          "score": 252
+        },
+        {
+          "shift": 1,
+          "train": 3,
+          "route": 3,
+          "score": 328
+        },
+        {
+          "shift": 1,
+          "train": 4,
+          "route": 1,
+          "score": 404
+        },
+        {
+          "shift": 1,
+          "train": 5,
+          "route": 4,
+          "score": 480
+        },
+        {
+          "shift": 1,
+          "train": 6,
+          "route": 3,
+          "score": 568
+        },
+        {
+          "shift": 1,
+          "train": 7,
+          "route": 2,
+          "score": 644
+        },
+        {
+          "shift": 2,
+          "train": 0,
+          "route": 2,
+          "score": 88
+        },
+        {
+          "shift": 2,
+          "train": 1,
+          "route": 4,
+          "score": 164
+        },
+        {
+          "shift": 2,
+          "train": 2,
+          "route": 3,
+          "score": 252
+        },
+        {
+          "shift": 2,
+          "train": 3,
+          "route": 1,
+          "score": 328
+        },
+        {
+          "shift": 2,
+          "train": 4,
+          "route": 2,
+          "score": 416
+        },
+        {
+          "shift": 2,
+          "train": 5,
+          "route": 3,
+          "score": 504
+        },
+        {
+          "shift": 2,
+          "train": 6,
+          "route": 1,
+          "score": 580
+        },
+        {
+          "shift": 2,
+          "train": 7,
+          "route": 4,
+          "score": 656
+        }
+      ],
+      "taps": 121,
+      "maxOverflow": 0,
+      "signals": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "first": {
+        "rev": 4,
+        "shift": 0,
+        "chosen": null,
+        "locked": false,
+        "points": 88,
+        "count": 1,
+        "route": 3,
+        "errors": 0
+      },
+      "blocked": {
+        "rev": 3,
+        "shift": 0,
+        "chosen": 0,
+        "locked": false,
+        "points": -25,
+        "count": 0,
+        "route": 1,
+        "errors": 1
+      },
+      "scores": [
+        668,
+        644,
+        656
+      ],
+      "arrivals": [
+        {
+          "shift": 0,
+          "train": 1,
+          "route": 2,
+          "score": 88
+        },
+        {
+          "shift": 0,
+          "train": 0,
+          "route": 3,
+          "score": 176
+        },
+        {
+          "shift": 0,
+          "train": 2,
+          "route": 4,
+          "score": 264
+        },
+        {
+          "shift": 0,
+          "train": 3,
+          "route": 1,
+          "score": 340
+        },
+        {
+          "shift": 0,
+          "train": 4,
+          "route": 3,
+          "score": 416
+        },
+        {
+          "shift": 0,
+          "train": 5,
+          "route": 4,
+          "score": 504
+        },
+        {
+          "shift": 0,
+          "train": 6,
+          "route": 2,
+          "score": 580
+        },
+        {
+          "shift": 0,
+          "train": 7,
+          "route": 1,
+          "score": 668
+        },
+        {
+          "shift": 1,
+          "train": 0,
+          "route": 4,
+          "score": 76
+        },
+        {
+          "shift": 1,
+          "train": 1,
+          "route": 1,
+          "score": 164
+        },
+        {
+          "shift": 1,
+          "train": 2,
+          "route": 2,
+          "score": 252
+        },
+        {
+          "shift": 1,
+          "train": 3,
+          "route": 3,
+          "score": 328
+        },
+        {
+          "shift": 1,
+          "train": 4,
+          "route": 1,
+          "score": 404
+        },
+        {
+          "shift": 1,
+          "train": 5,
+          "route": 4,
+          "score": 480
+        },
+        {
+          "shift": 1,
+          "train": 6,
+          "route": 3,
+          "score": 568
+        },
+        {
+          "shift": 1,
+          "train": 7,
+          "route": 2,
+          "score": 644
+        },
+        {
+          "shift": 2,
+          "train": 0,
+          "route": 2,
+          "score": 88
+        },
+        {
+          "shift": 2,
+          "train": 1,
+          "route": 4,
+          "score": 164
+        },
+        {
+          "shift": 2,
+          "train": 2,
+          "route": 3,
+          "score": 252
+        },
+        {
+          "shift": 2,
+          "train": 3,
+          "route": 1,
+          "score": 328
+        },
+        {
+          "shift": 2,
+          "train": 4,
+          "route": 2,
+          "score": 416
+        },
+        {
+          "shift": 2,
+          "train": 5,
+          "route": 3,
+          "score": 504
+        },
+        {
+          "shift": 2,
+          "train": 6,
+          "route": 1,
+          "score": 580
+        },
+        {
+          "shift": 2,
+          "train": 7,
+          "route": 4,
+          "score": 656
+        }
+      ],
+      "taps": 121,
+      "maxOverflow": 0,
+      "signals": []
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "first": {
+        "rev": 4,
+        "shift": 0,
+        "chosen": null,
+        "locked": false,
+        "points": 88,
+        "count": 1,
+        "route": 3,
+        "errors": 0
+      },
+      "blocked": {
+        "rev": 3,
+        "shift": 0,
+        "chosen": 0,
+        "locked": false,
+        "points": -25,
+        "count": 0,
+        "route": 1,
+        "errors": 1
+      },
+      "scores": [
+        668,
+        644,
+        656
+      ],
+      "arrivals": [
+        {
+          "shift": 0,
+          "train": 1,
+          "route": 2,
+          "score": 88
+        },
+        {
+          "shift": 0,
+          "train": 0,
+          "route": 3,
+          "score": 176
+        },
+        {
+          "shift": 0,
+          "train": 2,
+          "route": 4,
+          "score": 264
+        },
+        {
+          "shift": 0,
+          "train": 3,
+          "route": 1,
+          "score": 340
+        },
+        {
+          "shift": 0,
+          "train": 4,
+          "route": 3,
+          "score": 416
+        },
+        {
+          "shift": 0,
+          "train": 5,
+          "route": 4,
+          "score": 504
+        },
+        {
+          "shift": 0,
+          "train": 6,
+          "route": 2,
+          "score": 580
+        },
+        {
+          "shift": 0,
+          "train": 7,
+          "route": 1,
+          "score": 668
+        },
+        {
+          "shift": 1,
+          "train": 0,
+          "route": 4,
+          "score": 76
+        },
+        {
+          "shift": 1,
+          "train": 1,
+          "route": 1,
+          "score": 164
+        },
+        {
+          "shift": 1,
+          "train": 2,
+          "route": 2,
+          "score": 252
+        },
+        {
+          "shift": 1,
+          "train": 3,
+          "route": 3,
+          "score": 328
+        },
+        {
+          "shift": 1,
+          "train": 4,
+          "route": 1,
+          "score": 404
+        },
+        {
+          "shift": 1,
+          "train": 5,
+          "route": 4,
+          "score": 480
+        },
+        {
+          "shift": 1,
+          "train": 6,
+          "route": 3,
+          "score": 568
+        },
+        {
+          "shift": 1,
+          "train": 7,
+          "route": 2,
+          "score": 644
+        },
+        {
+          "shift": 2,
+          "train": 0,
+          "route": 2,
+          "score": 88
+        },
+        {
+          "shift": 2,
+          "train": 1,
+          "route": 4,
+          "score": 164
+        },
+        {
+          "shift": 2,
+          "train": 2,
+          "route": 3,
+          "score": 252
+        },
+        {
+          "shift": 2,
+          "train": 3,
+          "route": 1,
+          "score": 328
+        },
+        {
+          "shift": 2,
+          "train": 4,
+          "route": 2,
+          "score": 416
+        },
+        {
+          "shift": 2,
+          "train": 5,
+          "route": 3,
+          "score": 504
+        },
+        {
+          "shift": 2,
+          "train": 6,
+          "route": 1,
+          "score": 580
+        },
+        {
+          "shift": 2,
+          "train": 7,
+          "route": 4,
+          "score": 656
+        }
+      ],
+      "taps": 121,
+      "maxOverflow": 0,
+      "signals": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "first": {
+        "rev": 4,
+        "shift": 0,
+        "chosen": null,
+        "locked": false,
+        "points": 88,
+        "count": 1,
+        "route": 3,
+        "errors": 0
+      },
+      "blocked": {
+        "rev": 3,
+        "shift": 0,
+        "chosen": 0,
+        "locked": false,
+        "points": -25,
+        "count": 0,
+        "route": 1,
+        "errors": 1
+      },
+      "scores": [
+        668,
+        644,
+        656
+      ],
+      "arrivals": [
+        {
+          "shift": 0,
+          "train": 1,
+          "route": 2,
+          "score": 88
+        },
+        {
+          "shift": 0,
+          "train": 0,
+          "route": 3,
+          "score": 176
+        },
+        {
+          "shift": 0,
+          "train": 2,
+          "route": 4,
+          "score": 264
+        },
+        {
+          "shift": 0,
+          "train": 3,
+          "route": 1,
+          "score": 340
+        },
+        {
+          "shift": 0,
+          "train": 4,
+          "route": 3,
+          "score": 416
+        },
+        {
+          "shift": 0,
+          "train": 5,
+          "route": 4,
+          "score": 504
+        },
+        {
+          "shift": 0,
+          "train": 6,
+          "route": 2,
+          "score": 580
+        },
+        {
+          "shift": 0,
+          "train": 7,
+          "route": 1,
+          "score": 668
+        },
+        {
+          "shift": 1,
+          "train": 0,
+          "route": 4,
+          "score": 76
+        },
+        {
+          "shift": 1,
+          "train": 1,
+          "route": 1,
+          "score": 164
+        },
+        {
+          "shift": 1,
+          "train": 2,
+          "route": 2,
+          "score": 252
+        },
+        {
+          "shift": 1,
+          "train": 3,
+          "route": 3,
+          "score": 328
+        },
+        {
+          "shift": 1,
+          "train": 4,
+          "route": 1,
+          "score": 404
+        },
+        {
+          "shift": 1,
+          "train": 5,
+          "route": 4,
+          "score": 480
+        },
+        {
+          "shift": 1,
+          "train": 6,
+          "route": 3,
+          "score": 568
+        },
+        {
+          "shift": 1,
+          "train": 7,
+          "route": 2,
+          "score": 644
+        },
+        {
+          "shift": 2,
+          "train": 0,
+          "route": 2,
+          "score": 88
+        },
+        {
+          "shift": 2,
+          "train": 1,
+          "route": 4,
+          "score": 164
+        },
+        {
+          "shift": 2,
+          "train": 2,
+          "route": 3,
+          "score": 252
+        },
+        {
+          "shift": 2,
+          "train": 3,
+          "route": 1,
+          "score": 328
+        },
+        {
+          "shift": 2,
+          "train": 4,
+          "route": 2,
+          "score": 416
+        },
+        {
+          "shift": 2,
+          "train": 5,
+          "route": 3,
+          "score": 504
+        },
+        {
+          "shift": 2,
+          "train": 6,
+          "route": 1,
+          "score": 580
+        },
+        {
+          "shift": 2,
+          "train": 7,
+          "route": 4,
+          "score": 656
+        }
+      ],
+      "taps": 121,
+      "maxOverflow": 0,
+      "signals": []
+    }
+  ],
+  "errors": [],
+  "external": []
+}
