@@ -1,0 +1,8670 @@
+{
+  "version": "1.0.0",
+  "medals": [
+    {
+      "shift": 0,
+      "points": 643,
+      "award": "平安交班",
+      "awardB": "平安交班"
+    },
+    {
+      "shift": 1,
+      "points": 644,
+      "award": "平安交班",
+      "awardB": "平安交班"
+    },
+    {
+      "shift": 2,
+      "points": 656,
+      "award": "平安交班",
+      "awardB": "平安交班"
+    }
+  ],
+  "plan": [
+    {
+      "score": 668,
+      "steps": [
+        {
+          "id": 1,
+          "goal": 1,
+          "flips": [
+            1
+          ],
+          "late": 0
+        },
+        {
+          "id": 0,
+          "goal": 2,
+          "flips": [
+            0
+          ],
+          "late": 0
+        },
+        {
+          "id": 2,
+          "goal": 3,
+          "flips": [
+            2
+          ],
+          "late": 0
+        },
+        {
+          "id": 3,
+          "goal": 0,
+          "flips": [
+            0,
+            1
+          ],
+          "late": 0
+        },
+        {
+          "id": 4,
+          "goal": 2,
+          "flips": [
+            0,
+            2
+          ],
+          "late": 0
+        },
+        {
+          "id": 5,
+          "goal": 3,
+          "flips": [
+            2
+          ],
+          "late": 0
+        },
+        {
+          "id": 6,
+          "goal": 1,
+          "flips": [
+            0,
+            1
+          ],
+          "late": 0
+        },
+        {
+          "id": 7,
+          "goal": 0,
+          "flips": [
+            1
+          ],
+          "late": 0
+        }
+      ]
+    },
+    {
+      "score": 644,
+      "steps": [
+        {
+          "id": 0,
+          "goal": 3,
+          "flips": [
+            0,
+            2
+          ],
+          "late": 0
+        },
+        {
+          "id": 1,
+          "goal": 0,
+          "flips": [
+            0
+          ],
+          "late": 0
+        },
+        {
+          "id": 2,
+          "goal": 1,
+          "flips": [
+            1
+          ],
+          "late": 0
+        },
+        {
+          "id": 3,
+          "goal": 2,
+          "flips": [
+            0,
+            2
+          ],
+          "late": 0
+        },
+        {
+          "id": 4,
+          "goal": 0,
+          "flips": [
+            0,
+            1
+          ],
+          "late": 0
+        },
+        {
+          "id": 5,
+          "goal": 3,
+          "flips": [
+            0,
+            2
+          ],
+          "late": 0
+        },
+        {
+          "id": 6,
+          "goal": 2,
+          "flips": [
+            2
+          ],
+          "late": 0
+        },
+        {
+          "id": 7,
+          "goal": 1,
+          "flips": [
+            0,
+            1
+          ],
+          "late": 0
+        }
+      ]
+    },
+    {
+      "score": 656,
+      "steps": [
+        {
+          "id": 0,
+          "goal": 1,
+          "flips": [
+            1
+          ],
+          "late": 0
+        },
+        {
+          "id": 1,
+          "goal": 3,
+          "flips": [
+            0,
+            2
+          ],
+          "late": 0
+        },
+        {
+          "id": 2,
+          "goal": 2,
+          "flips": [
+            2
+          ],
+          "late": 0
+        },
+        {
+          "id": 3,
+          "goal": 0,
+          "flips": [
+            0,
+            1
+          ],
+          "late": 0
+        },
+        {
+          "id": 4,
+          "goal": 1,
+          "flips": [
+            1
+          ],
+          "late": 0
+        },
+        {
+          "id": 5,
+          "goal": 2,
+          "flips": [
+            0
+          ],
+          "late": 0
+        },
+        {
+          "id": 6,
+          "goal": 0,
+          "flips": [
+            0,
+            1
+          ],
+          "late": 0
+        },
+        {
+          "id": 7,
+          "goal": 3,
+          "flips": [
+            0,
+            2
+          ],
+          "late": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 1,
+      "before": {
+        "rev": 0,
+        "shift": 0,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 1,
+        "shift": 0,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 1,
+        "shift": 0,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 2,
+        "shift": 0,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": true,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "back",
+      "arg": null,
+      "before": {
+        "rev": 2,
+        "shift": 0,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": true,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 3,
+        "shift": 0,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 3,
+        "shift": 0,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 4,
+        "shift": 0,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": true,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 4,
+        "shift": 0,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": true,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 5,
+        "shift": 0,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": -25,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 1,
+      "before": {
+        "rev": 5,
+        "shift": 0,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -25,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 6,
+        "shift": 0,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -37,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 1,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 6,
+        "shift": 0,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -37,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 1,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 7,
+        "shift": 0,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -37,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 1,
+        "locked": true,
+        "throws": 1,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 7,
+        "shift": 0,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": -37,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 1,
+        "locked": true,
+        "throws": 1,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 8,
+        "shift": 0,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "points": 63,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 0,
+      "before": {
+        "rev": 8,
+        "shift": 0,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "points": 63,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 9,
+        "shift": 0,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "points": 63,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 0,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 9,
+        "shift": 0,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "points": 63,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 0,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 10,
+        "shift": 0,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "points": 51,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 0,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 10,
+        "shift": 0,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "points": 51,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 0,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 11,
+        "shift": 0,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "points": 51,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 0,
+        "locked": true,
+        "throws": 2,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 11,
+        "shift": 0,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "points": 51,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 0,
+        "locked": true,
+        "throws": 2,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 12,
+        "shift": 0,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 151,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 2,
+      "before": {
+        "rev": 12,
+        "shift": 0,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 151,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 13,
+        "shift": 0,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 151,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 2,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 2,
+      "before": {
+        "rev": 13,
+        "shift": 0,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 151,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 2,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 14,
+        "shift": 0,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 139,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 2,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 14,
+        "shift": 0,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 139,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 2,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 15,
+        "shift": 0,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 139,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 2,
+        "locked": true,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 15,
+        "shift": 0,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 139,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 2,
+        "locked": true,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 16,
+        "shift": 0,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 239,
+        "route": 3,
+        "ptr": "111",
+        "chosen": null,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 3,
+      "before": {
+        "rev": 16,
+        "shift": 0,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 239,
+        "route": 3,
+        "ptr": "111",
+        "chosen": null,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 17,
+        "shift": 0,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 239,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 3,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 17,
+        "shift": 0,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 239,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 3,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 18,
+        "shift": 0,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 227,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 3,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 1,
+      "before": {
+        "rev": 18,
+        "shift": 0,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 227,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 3,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 19,
+        "shift": 0,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 215,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 3,
+        "locked": false,
+        "throws": 5,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 19,
+        "shift": 0,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 215,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 3,
+        "locked": false,
+        "throws": 5,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 20,
+        "shift": 0,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 215,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 3,
+        "locked": true,
+        "throws": 5,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 20,
+        "shift": 0,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 215,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 3,
+        "locked": true,
+        "throws": 5,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 21,
+        "shift": 0,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 315,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 5,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 4,
+      "before": {
+        "rev": 21,
+        "shift": 0,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 315,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 5,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 22,
+        "shift": 0,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 315,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 4,
+        "locked": false,
+        "throws": 5,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 22,
+        "shift": 0,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 315,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 4,
+        "locked": false,
+        "throws": 5,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 23,
+        "shift": 0,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 303,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 4,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 2,
+      "before": {
+        "rev": 23,
+        "shift": 0,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 303,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 4,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 24,
+        "shift": 0,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 291,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 4,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 24,
+        "shift": 0,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 291,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 4,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 25,
+        "shift": 0,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 291,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 4,
+        "locked": true,
+        "throws": 7,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 25,
+        "shift": 0,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 291,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 4,
+        "locked": true,
+        "throws": 7,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 26,
+        "shift": 0,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "points": 391,
+        "route": 2,
+        "ptr": "100",
+        "chosen": null,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 5,
+      "before": {
+        "rev": 26,
+        "shift": 0,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "points": 391,
+        "route": 2,
+        "ptr": "100",
+        "chosen": null,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 27,
+        "shift": 0,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "points": 391,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 5,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 2,
+      "before": {
+        "rev": 27,
+        "shift": 0,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "points": 391,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 5,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 28,
+        "shift": 0,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "points": 379,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 5,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 28,
+        "shift": 0,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "points": 379,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 5,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 29,
+        "shift": 0,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "points": 379,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 5,
+        "locked": true,
+        "throws": 8,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 29,
+        "shift": 0,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "points": 379,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 5,
+        "locked": true,
+        "throws": 8,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 30,
+        "shift": 0,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 479,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 6,
+      "before": {
+        "rev": 30,
+        "shift": 0,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 479,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 31,
+        "shift": 0,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 479,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 6,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 31,
+        "shift": 0,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 479,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 6,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 32,
+        "shift": 0,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 467,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 6,
+        "locked": false,
+        "throws": 9,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 1,
+      "before": {
+        "rev": 32,
+        "shift": 0,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 467,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 6,
+        "locked": false,
+        "throws": 9,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 33,
+        "shift": 0,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 455,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 6,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 33,
+        "shift": 0,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 455,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 6,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 34,
+        "shift": 0,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 455,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 6,
+        "locked": true,
+        "throws": 10,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 34,
+        "shift": 0,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 455,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 6,
+        "locked": true,
+        "throws": 10,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 35,
+        "shift": 0,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 555,
+        "route": 1,
+        "ptr": "011",
+        "chosen": null,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 7,
+      "before": {
+        "rev": 35,
+        "shift": 0,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 555,
+        "route": 1,
+        "ptr": "011",
+        "chosen": null,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 36,
+        "shift": 0,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 555,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 7,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 1,
+      "before": {
+        "rev": 36,
+        "shift": 0,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 555,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 7,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 37,
+        "shift": 0,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 543,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 7,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 37,
+        "shift": 0,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 543,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 7,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 38,
+        "shift": 0,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 543,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 7,
+        "locked": true,
+        "throws": 11,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 38,
+        "shift": 0,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 543,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 7,
+        "locked": true,
+        "throws": 11,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 39,
+        "shift": 0,
+        "role": "A",
+        "count": 8,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 643,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "A",
+      "action": "again",
+      "arg": null,
+      "before": {
+        "rev": 39,
+        "shift": 0,
+        "role": "A",
+        "count": 8,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 643,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 40,
+        "shift": 0,
+        "role": "A",
+        "count": 8,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 643,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "role": "B",
+      "action": "again",
+      "arg": null,
+      "before": {
+        "rev": 40,
+        "shift": 0,
+        "role": "B",
+        "count": 8,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 643,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 1
+      },
+      "after": {
+        "rev": 41,
+        "shift": 1,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 0,
+      "before": {
+        "rev": 41,
+        "shift": 1,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 42,
+        "shift": 1,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 0,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 42,
+        "shift": 1,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 0,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 43,
+        "shift": 1,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -12,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 0,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 2,
+      "before": {
+        "rev": 43,
+        "shift": 1,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -12,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 0,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 44,
+        "shift": 1,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -24,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 0,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 44,
+        "shift": 1,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -24,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 0,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 45,
+        "shift": 1,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -24,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 0,
+        "locked": true,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 45,
+        "shift": 1,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": -24,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 0,
+        "locked": true,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 46,
+        "shift": 1,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 76,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 1,
+      "before": {
+        "rev": 46,
+        "shift": 1,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 76,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 47,
+        "shift": 1,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 76,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 1,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 47,
+        "shift": 1,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 76,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 1,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 48,
+        "shift": 1,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 64,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 1,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 48,
+        "shift": 1,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 64,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 1,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 49,
+        "shift": 1,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 64,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 1,
+        "locked": true,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 49,
+        "shift": 1,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 64,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 1,
+        "locked": true,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 50,
+        "shift": 1,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 2,
+      "before": {
+        "rev": 50,
+        "shift": 1,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 51,
+        "shift": 1,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 2,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 1,
+      "before": {
+        "rev": 51,
+        "shift": 1,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 2,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 52,
+        "shift": 1,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 152,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 2,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 52,
+        "shift": 1,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 152,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 2,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 53,
+        "shift": 1,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 152,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 2,
+        "locked": true,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 53,
+        "shift": 1,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 152,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 2,
+        "locked": true,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 54,
+        "shift": 1,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 1,
+        "ptr": "011",
+        "chosen": null,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 3,
+      "before": {
+        "rev": 54,
+        "shift": 1,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 1,
+        "ptr": "011",
+        "chosen": null,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 55,
+        "shift": 1,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 3,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 55,
+        "shift": 1,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 3,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 56,
+        "shift": 1,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 240,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 3,
+        "locked": false,
+        "throws": 5,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 2,
+      "before": {
+        "rev": 56,
+        "shift": 1,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 240,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 3,
+        "locked": false,
+        "throws": 5,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 57,
+        "shift": 1,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 228,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 3,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 57,
+        "shift": 1,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 228,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 3,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 58,
+        "shift": 1,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 228,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 3,
+        "locked": true,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 58,
+        "shift": 1,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 228,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 3,
+        "locked": true,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 59,
+        "shift": 1,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 4,
+      "before": {
+        "rev": 59,
+        "shift": 1,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 60,
+        "shift": 1,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 4,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 60,
+        "shift": 1,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 4,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 61,
+        "shift": 1,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 316,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 4,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 1,
+      "before": {
+        "rev": 61,
+        "shift": 1,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 316,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 4,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 62,
+        "shift": 1,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 304,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 4,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 62,
+        "shift": 1,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 304,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 4,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 63,
+        "shift": 1,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 304,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 4,
+        "locked": true,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 63,
+        "shift": 1,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 304,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 4,
+        "locked": true,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 64,
+        "shift": 1,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 404,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 5,
+      "before": {
+        "rev": 64,
+        "shift": 1,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 404,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 65,
+        "shift": 1,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 404,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 5,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 65,
+        "shift": 1,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 404,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 5,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 66,
+        "shift": 1,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 392,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 5,
+        "locked": false,
+        "throws": 9,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 2,
+      "before": {
+        "rev": 66,
+        "shift": 1,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 392,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 5,
+        "locked": false,
+        "throws": 9,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 67,
+        "shift": 1,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 380,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 5,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 67,
+        "shift": 1,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 380,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 5,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 68,
+        "shift": 1,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 380,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 5,
+        "locked": true,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 68,
+        "shift": 1,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 380,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 5,
+        "locked": true,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 69,
+        "shift": 1,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 480,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 6,
+      "before": {
+        "rev": 69,
+        "shift": 1,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 480,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 70,
+        "shift": 1,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 480,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 6,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 2,
+      "before": {
+        "rev": 70,
+        "shift": 1,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 480,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 6,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 71,
+        "shift": 1,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 468,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 6,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 71,
+        "shift": 1,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 468,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 6,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 72,
+        "shift": 1,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 468,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 6,
+        "locked": true,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 72,
+        "shift": 1,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 468,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 6,
+        "locked": true,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 73,
+        "shift": 1,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 568,
+        "route": 2,
+        "ptr": "100",
+        "chosen": null,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 7,
+      "before": {
+        "rev": 73,
+        "shift": 1,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 568,
+        "route": 2,
+        "ptr": "100",
+        "chosen": null,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 74,
+        "shift": 1,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 568,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 7,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 74,
+        "shift": 1,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 568,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 7,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 75,
+        "shift": 1,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 556,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 7,
+        "locked": false,
+        "throws": 12,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 1,
+      "before": {
+        "rev": 75,
+        "shift": 1,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 556,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 7,
+        "locked": false,
+        "throws": 12,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 76,
+        "shift": 1,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 544,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 7,
+        "locked": false,
+        "throws": 13,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 76,
+        "shift": 1,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 544,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 7,
+        "locked": false,
+        "throws": 13,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 77,
+        "shift": 1,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 544,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 7,
+        "locked": true,
+        "throws": 13,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 77,
+        "shift": 1,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 544,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 7,
+        "locked": true,
+        "throws": 13,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 78,
+        "shift": 1,
+        "role": "A",
+        "count": 8,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 644,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 13,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "again",
+      "arg": null,
+      "before": {
+        "rev": 78,
+        "shift": 1,
+        "role": "A",
+        "count": 8,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 644,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 13,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 79,
+        "shift": 1,
+        "role": "A",
+        "count": 8,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 644,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 13,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "again",
+      "arg": null,
+      "before": {
+        "rev": 79,
+        "shift": 1,
+        "role": "B",
+        "count": 8,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 644,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 13,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 80,
+        "shift": 2,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 0,
+      "before": {
+        "rev": 80,
+        "shift": 2,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 81,
+        "shift": 2,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 0,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 1,
+      "before": {
+        "rev": 81,
+        "shift": 2,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 0,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 82,
+        "shift": 2,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -12,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 0,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 82,
+        "shift": 2,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -12,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 0,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 83,
+        "shift": 2,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -12,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 0,
+        "locked": true,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 83,
+        "shift": 2,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": -12,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 0,
+        "locked": true,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 84,
+        "shift": 2,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 88,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 1,
+      "before": {
+        "rev": 84,
+        "shift": 2,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 88,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 85,
+        "shift": 2,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 88,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 1,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 85,
+        "shift": 2,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 88,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 1,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 86,
+        "shift": 2,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 76,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 1,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 2,
+      "before": {
+        "rev": 86,
+        "shift": 2,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 76,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 1,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 87,
+        "shift": 2,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 64,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 1,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 87,
+        "shift": 2,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 64,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 1,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 88,
+        "shift": 2,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 64,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 1,
+        "locked": true,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 88,
+        "shift": 2,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 64,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 1,
+        "locked": true,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 89,
+        "shift": 2,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 3,
+        "ptr": "111",
+        "chosen": null,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 2,
+      "before": {
+        "rev": 89,
+        "shift": 2,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 3,
+        "ptr": "111",
+        "chosen": null,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 90,
+        "shift": 2,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 2,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 2,
+      "before": {
+        "rev": 90,
+        "shift": 2,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 2,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 91,
+        "shift": 2,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 152,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 2,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 91,
+        "shift": 2,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 152,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 2,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 92,
+        "shift": 2,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 152,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 2,
+        "locked": true,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 92,
+        "shift": 2,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 152,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 2,
+        "locked": true,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 93,
+        "shift": 2,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 3,
+      "before": {
+        "rev": 93,
+        "shift": 2,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 94,
+        "shift": 2,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 3,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 94,
+        "shift": 2,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 3,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 95,
+        "shift": 2,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 240,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 3,
+        "locked": false,
+        "throws": 5,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 1,
+      "before": {
+        "rev": 95,
+        "shift": 2,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 240,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 3,
+        "locked": false,
+        "throws": 5,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 96,
+        "shift": 2,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 228,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 3,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 96,
+        "shift": 2,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 228,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 3,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 97,
+        "shift": 2,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 228,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 3,
+        "locked": true,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 97,
+        "shift": 2,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 228,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 3,
+        "locked": true,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 98,
+        "shift": 2,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 4,
+      "before": {
+        "rev": 98,
+        "shift": 2,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 99,
+        "shift": 2,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 4,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 1,
+      "before": {
+        "rev": 99,
+        "shift": 2,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 4,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 100,
+        "shift": 2,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 316,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 4,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 100,
+        "shift": 2,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 316,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 4,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 101,
+        "shift": 2,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 316,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 4,
+        "locked": true,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 101,
+        "shift": 2,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 316,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 4,
+        "locked": true,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 102,
+        "shift": 2,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 416,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 5,
+      "before": {
+        "rev": 102,
+        "shift": 2,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 416,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 103,
+        "shift": 2,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 416,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 5,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 103,
+        "shift": 2,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 416,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 5,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 104,
+        "shift": 2,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 404,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 5,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 104,
+        "shift": 2,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 404,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 5,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 105,
+        "shift": 2,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 404,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 5,
+        "locked": true,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 105,
+        "shift": 2,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 404,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 5,
+        "locked": true,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 106,
+        "shift": 2,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 504,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 6,
+      "before": {
+        "rev": 106,
+        "shift": 2,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 504,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 107,
+        "shift": 2,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 504,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 6,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 107,
+        "shift": 2,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 504,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 6,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 108,
+        "shift": 2,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 492,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 6,
+        "locked": false,
+        "throws": 9,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 1,
+      "before": {
+        "rev": 108,
+        "shift": 2,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 492,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 6,
+        "locked": false,
+        "throws": 9,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 109,
+        "shift": 2,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 480,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 6,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 109,
+        "shift": 2,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 480,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 6,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 110,
+        "shift": 2,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 480,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 6,
+        "locked": true,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 110,
+        "shift": 2,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 480,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 6,
+        "locked": true,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 111,
+        "shift": 2,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 580,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "choose",
+      "arg": 7,
+      "before": {
+        "rev": 111,
+        "shift": 2,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 580,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 112,
+        "shift": 2,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 580,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 7,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 0,
+      "before": {
+        "rev": 112,
+        "shift": 2,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 580,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 7,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 113,
+        "shift": 2,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 568,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 7,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "flip",
+      "arg": 2,
+      "before": {
+        "rev": 113,
+        "shift": 2,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 568,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 7,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 114,
+        "shift": 2,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 556,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 7,
+        "locked": false,
+        "throws": 12,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "B",
+      "action": "lock",
+      "arg": null,
+      "before": {
+        "rev": 114,
+        "shift": 2,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 556,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 7,
+        "locked": false,
+        "throws": 12,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 115,
+        "shift": 2,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 556,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 7,
+        "locked": true,
+        "throws": 12,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "role": "A",
+      "action": "go",
+      "arg": null,
+      "before": {
+        "rev": 115,
+        "shift": 2,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 556,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 7,
+        "locked": true,
+        "throws": 12,
+        "late": 0,
+        "errors": 0
+      },
+      "after": {
+        "rev": 116,
+        "shift": 2,
+        "role": "A",
+        "count": 8,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 656,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 12,
+        "late": 0,
+        "errors": 0
+      }
+    }
+  ],
+  "sync": [
+    {
+      "a": {
+        "rev": 1,
+        "shift": 0,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 1,
+        "shift": 0,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 2,
+        "shift": 0,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": true,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 2,
+        "shift": 0,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": true,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 3,
+        "shift": 0,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 3,
+        "shift": 0,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 4,
+        "shift": 0,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": true,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 4,
+        "shift": 0,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": true,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 5,
+        "shift": 0,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": -25,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 5,
+        "shift": 0,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -25,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 1,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 7,
+        "shift": 0,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": -37,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 1,
+        "locked": true,
+        "throws": 1,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 7,
+        "shift": 0,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -37,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 1,
+        "locked": true,
+        "throws": 1,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 8,
+        "shift": 0,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "points": 63,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 8,
+        "shift": 0,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "points": 63,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 9,
+        "shift": 0,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "points": 63,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 0,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 9,
+        "shift": 0,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "points": 63,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 0,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 11,
+        "shift": 0,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "points": 51,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 0,
+        "locked": true,
+        "throws": 2,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 11,
+        "shift": 0,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          1
+        ],
+        "points": 51,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 0,
+        "locked": true,
+        "throws": 2,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 12,
+        "shift": 0,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 151,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 12,
+        "shift": 0,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 151,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 13,
+        "shift": 0,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 151,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 2,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 13,
+        "shift": 0,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 151,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 2,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 15,
+        "shift": 0,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 139,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 2,
+        "locked": true,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 15,
+        "shift": 0,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 139,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 2,
+        "locked": true,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 15,
+        "shift": 0,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 139,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 2,
+        "locked": true,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 15,
+        "shift": 0,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          1,
+          0
+        ],
+        "points": 139,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 2,
+        "locked": true,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 16,
+        "shift": 0,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 239,
+        "route": 3,
+        "ptr": "111",
+        "chosen": null,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 16,
+        "shift": 0,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 239,
+        "route": 3,
+        "ptr": "111",
+        "chosen": null,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 17,
+        "shift": 0,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 239,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 3,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 17,
+        "shift": 0,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 239,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 3,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 20,
+        "shift": 0,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 215,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 3,
+        "locked": true,
+        "throws": 5,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 20,
+        "shift": 0,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          1,
+          0,
+          2
+        ],
+        "points": 215,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 3,
+        "locked": true,
+        "throws": 5,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 21,
+        "shift": 0,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 315,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 5,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 21,
+        "shift": 0,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 315,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 5,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 22,
+        "shift": 0,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 315,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 4,
+        "locked": false,
+        "throws": 5,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 22,
+        "shift": 0,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 315,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 4,
+        "locked": false,
+        "throws": 5,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 25,
+        "shift": 0,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 291,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 4,
+        "locked": true,
+        "throws": 7,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 25,
+        "shift": 0,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "points": 291,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 4,
+        "locked": true,
+        "throws": 7,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 26,
+        "shift": 0,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "points": 391,
+        "route": 2,
+        "ptr": "100",
+        "chosen": null,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 26,
+        "shift": 0,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "points": 391,
+        "route": 2,
+        "ptr": "100",
+        "chosen": null,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 27,
+        "shift": 0,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "points": 391,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 5,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 27,
+        "shift": 0,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "points": 391,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 5,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 29,
+        "shift": 0,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "points": 379,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 5,
+        "locked": true,
+        "throws": 8,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 29,
+        "shift": 0,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "points": 379,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 5,
+        "locked": true,
+        "throws": 8,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 30,
+        "shift": 0,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 479,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 30,
+        "shift": 0,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 479,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 31,
+        "shift": 0,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 479,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 6,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 31,
+        "shift": 0,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 479,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 6,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 34,
+        "shift": 0,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 455,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 6,
+        "locked": true,
+        "throws": 10,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 34,
+        "shift": 0,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 455,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 6,
+        "locked": true,
+        "throws": 10,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 35,
+        "shift": 0,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 555,
+        "route": 1,
+        "ptr": "011",
+        "chosen": null,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 35,
+        "shift": 0,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 555,
+        "route": 1,
+        "ptr": "011",
+        "chosen": null,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 36,
+        "shift": 0,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 555,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 7,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 36,
+        "shift": 0,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 555,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 7,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 38,
+        "shift": 0,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 543,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 7,
+        "locked": true,
+        "throws": 11,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 38,
+        "shift": 0,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 543,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 7,
+        "locked": true,
+        "throws": 11,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 39,
+        "shift": 0,
+        "role": "A",
+        "count": 8,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 643,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 39,
+        "shift": 0,
+        "role": "B",
+        "count": 8,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 643,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 40,
+        "shift": 0,
+        "role": "A",
+        "count": 8,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 643,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 1
+      },
+      "b": {
+        "rev": 40,
+        "shift": 0,
+        "role": "B",
+        "count": 8,
+        "ids": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 643,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 1
+      }
+    },
+    {
+      "a": {
+        "rev": 41,
+        "shift": 1,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 41,
+        "shift": 1,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 42,
+        "shift": 1,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 0,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 42,
+        "shift": 1,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 0,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 45,
+        "shift": 1,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": -24,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 0,
+        "locked": true,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 45,
+        "shift": 1,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -24,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 0,
+        "locked": true,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 46,
+        "shift": 1,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 76,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 46,
+        "shift": 1,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 76,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 47,
+        "shift": 1,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 76,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 1,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 47,
+        "shift": 1,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 76,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 1,
+        "locked": false,
+        "throws": 2,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 49,
+        "shift": 1,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 64,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 1,
+        "locked": true,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 49,
+        "shift": 1,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 64,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 1,
+        "locked": true,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 50,
+        "shift": 1,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 50,
+        "shift": 1,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 0,
+        "ptr": "001",
+        "chosen": null,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 51,
+        "shift": 1,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 2,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 51,
+        "shift": 1,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 0,
+        "ptr": "001",
+        "chosen": 2,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 53,
+        "shift": 1,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 152,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 2,
+        "locked": true,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 53,
+        "shift": 1,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 152,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 2,
+        "locked": true,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 54,
+        "shift": 1,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 1,
+        "ptr": "011",
+        "chosen": null,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 54,
+        "shift": 1,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 1,
+        "ptr": "011",
+        "chosen": null,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 55,
+        "shift": 1,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 3,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 55,
+        "shift": 1,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 1,
+        "ptr": "011",
+        "chosen": 3,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 58,
+        "shift": 1,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 228,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 3,
+        "locked": true,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 58,
+        "shift": 1,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 228,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 3,
+        "locked": true,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 59,
+        "shift": 1,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 59,
+        "shift": 1,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 60,
+        "shift": 1,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 4,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 60,
+        "shift": 1,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 4,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 63,
+        "shift": 1,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 304,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 4,
+        "locked": true,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 63,
+        "shift": 1,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 304,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 4,
+        "locked": true,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 64,
+        "shift": 1,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 404,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 64,
+        "shift": 1,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 404,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 65,
+        "shift": 1,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 404,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 5,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 65,
+        "shift": 1,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 404,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 5,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 68,
+        "shift": 1,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 380,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 5,
+        "locked": true,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 68,
+        "shift": 1,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 380,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 5,
+        "locked": true,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 69,
+        "shift": 1,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 480,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 69,
+        "shift": 1,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 480,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 70,
+        "shift": 1,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 480,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 6,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 70,
+        "shift": 1,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 480,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 6,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 72,
+        "shift": 1,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 468,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 6,
+        "locked": true,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 72,
+        "shift": 1,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 468,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 6,
+        "locked": true,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 73,
+        "shift": 1,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 568,
+        "route": 2,
+        "ptr": "100",
+        "chosen": null,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 73,
+        "shift": 1,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 568,
+        "route": 2,
+        "ptr": "100",
+        "chosen": null,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 74,
+        "shift": 1,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 568,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 7,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 74,
+        "shift": 1,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 568,
+        "route": 2,
+        "ptr": "100",
+        "chosen": 7,
+        "locked": false,
+        "throws": 11,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 77,
+        "shift": 1,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 544,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 7,
+        "locked": true,
+        "throws": 13,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 77,
+        "shift": 1,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 544,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 7,
+        "locked": true,
+        "throws": 13,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 78,
+        "shift": 1,
+        "role": "A",
+        "count": 8,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 644,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 13,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 78,
+        "shift": 1,
+        "role": "B",
+        "count": 8,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 644,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 13,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 79,
+        "shift": 1,
+        "role": "A",
+        "count": 8,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 644,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 13,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 79,
+        "shift": 1,
+        "role": "B",
+        "count": 8,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 644,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 13,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 80,
+        "shift": 2,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 80,
+        "shift": 2,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 81,
+        "shift": 2,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 0,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 81,
+        "shift": 2,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": 0,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 0,
+        "locked": false,
+        "throws": 0,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 83,
+        "shift": 2,
+        "role": "A",
+        "count": 0,
+        "ids": [],
+        "points": -12,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 0,
+        "locked": true,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 83,
+        "shift": 2,
+        "role": "B",
+        "count": 0,
+        "ids": [],
+        "points": -12,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 0,
+        "locked": true,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 84,
+        "shift": 2,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 88,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 84,
+        "shift": 2,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 88,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 85,
+        "shift": 2,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 88,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 1,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 85,
+        "shift": 2,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 88,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 1,
+        "locked": false,
+        "throws": 1,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 88,
+        "shift": 2,
+        "role": "A",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 64,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 1,
+        "locked": true,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 88,
+        "shift": 2,
+        "role": "B",
+        "count": 1,
+        "ids": [
+          0
+        ],
+        "points": 64,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 1,
+        "locked": true,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 89,
+        "shift": 2,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 3,
+        "ptr": "111",
+        "chosen": null,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 89,
+        "shift": 2,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 3,
+        "ptr": "111",
+        "chosen": null,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 90,
+        "shift": 2,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 2,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 90,
+        "shift": 2,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 164,
+        "route": 3,
+        "ptr": "111",
+        "chosen": 2,
+        "locked": false,
+        "throws": 3,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 92,
+        "shift": 2,
+        "role": "A",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 152,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 2,
+        "locked": true,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 92,
+        "shift": 2,
+        "role": "B",
+        "count": 2,
+        "ids": [
+          0,
+          1
+        ],
+        "points": 152,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 2,
+        "locked": true,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 93,
+        "shift": 2,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 93,
+        "shift": 2,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 94,
+        "shift": 2,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 3,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 94,
+        "shift": 2,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 252,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 3,
+        "locked": false,
+        "throws": 4,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 97,
+        "shift": 2,
+        "role": "A",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 228,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 3,
+        "locked": true,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 97,
+        "shift": 2,
+        "role": "B",
+        "count": 3,
+        "ids": [
+          0,
+          1,
+          2
+        ],
+        "points": 228,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 3,
+        "locked": true,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 98,
+        "shift": 2,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 98,
+        "shift": 2,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 99,
+        "shift": 2,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 4,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 99,
+        "shift": 2,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 328,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 4,
+        "locked": false,
+        "throws": 6,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 101,
+        "shift": 2,
+        "role": "A",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 316,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 4,
+        "locked": true,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 101,
+        "shift": 2,
+        "role": "B",
+        "count": 4,
+        "ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "points": 316,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 4,
+        "locked": true,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 102,
+        "shift": 2,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 416,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 102,
+        "shift": 2,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 416,
+        "route": 1,
+        "ptr": "010",
+        "chosen": null,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 103,
+        "shift": 2,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 416,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 5,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 103,
+        "shift": 2,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 416,
+        "route": 1,
+        "ptr": "010",
+        "chosen": 5,
+        "locked": false,
+        "throws": 7,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 105,
+        "shift": 2,
+        "role": "A",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 404,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 5,
+        "locked": true,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 105,
+        "shift": 2,
+        "role": "B",
+        "count": 5,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "points": 404,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 5,
+        "locked": true,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 106,
+        "shift": 2,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 504,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 106,
+        "shift": 2,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 504,
+        "route": 2,
+        "ptr": "110",
+        "chosen": null,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 107,
+        "shift": 2,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 504,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 6,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 107,
+        "shift": 2,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 504,
+        "route": 2,
+        "ptr": "110",
+        "chosen": 6,
+        "locked": false,
+        "throws": 8,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 110,
+        "shift": 2,
+        "role": "A",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 480,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 6,
+        "locked": true,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 110,
+        "shift": 2,
+        "role": "B",
+        "count": 6,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "points": 480,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 6,
+        "locked": true,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 111,
+        "shift": 2,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 580,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 111,
+        "shift": 2,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 580,
+        "route": 0,
+        "ptr": "000",
+        "chosen": null,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 112,
+        "shift": 2,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 580,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 7,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 112,
+        "shift": 2,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 580,
+        "route": 0,
+        "ptr": "000",
+        "chosen": 7,
+        "locked": false,
+        "throws": 10,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 115,
+        "shift": 2,
+        "role": "A",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 556,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 7,
+        "locked": true,
+        "throws": 12,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 115,
+        "shift": 2,
+        "role": "B",
+        "count": 7,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "points": 556,
+        "route": 3,
+        "ptr": "101",
+        "chosen": 7,
+        "locked": true,
+        "throws": 12,
+        "late": 0,
+        "errors": 0
+      }
+    },
+    {
+      "a": {
+        "rev": 116,
+        "shift": 2,
+        "role": "A",
+        "count": 8,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 656,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 12,
+        "late": 0,
+        "errors": 0
+      },
+      "b": {
+        "rev": 116,
+        "shift": 2,
+        "role": "B",
+        "count": 8,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "points": 656,
+        "route": 3,
+        "ptr": "101",
+        "chosen": null,
+        "locked": false,
+        "throws": 12,
+        "late": 0,
+        "errors": 0
+      }
+    }
+  ],
+  "errors": [],
+  "outside": 0,
+  "chrome": "159.0.8154.108"
+}
