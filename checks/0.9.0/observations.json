@@ -1,0 +1,171 @@
+{
+  "version": "0.9.0",
+  "kind": "Chromium desktop and touch emulation, two isolated contexts",
+  "cases": [
+    {
+      "id": "third",
+      "seat": "",
+      "warning": "两席均已入座。"
+    },
+    {
+      "id": "during-poll",
+      "delay_ms": 560,
+      "clicks": 4,
+      "sent": 4,
+      "blocked": 0,
+      "trials": [
+        {
+          "before": 0,
+          "rev": 1,
+          "switch": 1,
+          "taps": 1,
+          "points": -12
+        },
+        {
+          "before": 1,
+          "rev": 2,
+          "switch": 0,
+          "taps": 2,
+          "points": -24
+        },
+        {
+          "before": 2,
+          "rev": 3,
+          "switch": 1,
+          "taps": 3,
+          "points": -36
+        },
+        {
+          "before": 3,
+          "rev": 4,
+          "switch": 0,
+          "taps": 4,
+          "points": -48
+        }
+      ]
+    },
+    {
+      "id": "offline",
+      "elapsed_ms": 4370,
+      "text": true,
+      "enabled": false,
+      "rev": 5,
+      "restored": [
+        5,
+        "B",
+        0
+      ]
+    },
+    {
+      "id": "reload",
+      "state": [
+        5,
+        "B",
+        0,
+        "000"
+      ]
+    },
+    {
+      "id": "handoff",
+      "a": {
+        "rev": 8,
+        "role": "A",
+        "history": [
+          "N37"
+        ],
+        "score": 40,
+        "route": "100"
+      },
+      "b": {
+        "rev": 8,
+        "role": "B",
+        "history": [
+          "N37"
+        ],
+        "score": 40,
+        "route": "100"
+      }
+    },
+    {
+      "id": "replace",
+      "confirmation": true,
+      "joined": true,
+      "turn": 9,
+      "feedback": "",
+      "log": "扳道员离桌，进路保留，等待补位。",
+      "sourceRev": 9
+    },
+    {
+      "id": "layout",
+      "views": [
+        {
+          "width": 320,
+          "height": 568,
+          "doc": 320,
+          "right": 315,
+          "baseline": 616,
+          "labelwrap": false
+        },
+        {
+          "width": 360,
+          "height": 800,
+          "doc": 360,
+          "right": 355,
+          "baseline": 655,
+          "labelwrap": false
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "doc": 390,
+          "right": 384,
+          "baseline": 683,
+          "labelwrap": false
+        },
+        {
+          "width": 412,
+          "height": 915,
+          "doc": 412,
+          "right": 406,
+          "baseline": 705,
+          "labelwrap": false
+        },
+        {
+          "width": 668,
+          "height": 375,
+          "doc": 668,
+          "right": 604,
+          "baseline": 586,
+          "labelwrap": false
+        },
+        {
+          "width": 844,
+          "height": 390,
+          "doc": 844,
+          "right": 827,
+          "baseline": 513,
+          "labelwrap": false
+        },
+        {
+          "width": 960,
+          "height": 540,
+          "doc": 960,
+          "right": 941,
+          "baseline": 434,
+          "labelwrap": false
+        },
+        {
+          "width": 1280,
+          "height": 720,
+          "doc": 1280,
+          "right": 1230,
+          "baseline": 592,
+          "labelwrap": false
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "browser": "159.0.8154.108"
+}
