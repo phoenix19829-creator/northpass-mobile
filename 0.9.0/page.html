@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>雪线夜班 · Northpass</title>
+<style>
+:root{color-scheme:dark;--gold:#e6c17c;--pale:#fff2cc;--mint:#9fe3cd;--ink:#152e34;--red:#b5482f;--serif:'STZhongsong','Source Han Serif SC','SimSun',serif}
+*{box-sizing:border-box}body{margin:0;color:#f8efd5;background:#061c25;font-family:'Microsoft YaHei',system-ui,sans-serif;min-height:100svh}
+body::before{position:fixed;inset:0;content:'';background:linear-gradient(180deg,#06222b43,transparent 24%,#03162088 70%,#041a24d4),url(data:image/png;base64,ARTDATA) center 42% / cover;z-index:-1}
+button,input{font:inherit;color:inherit;min-height:43px;border:1px solid #bd9a67;border-radius:6px;cursor:pointer;touch-action:manipulation}
+button{background:linear-gradient(#19494b,#123538);box-shadow:inset 0 0 0 2px #081f26,0 2px 3px #020f16a1;padding:8px 15px;font-weight:bold;letter-spacing:.04em}
+button:not(:disabled):hover{filter:brightness(1.14)}button:disabled{opacity:.59;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #eb873b;outline-offset:3px}
+input{width:100%;background:#061e2a8f;padding:5px 12px;cursor:text;font-family:monospace;font-size:16px;letter-spacing:3px;text-transform:uppercase}
+.gold{background:linear-gradient(#f9e1a8,#d6ac64);color:#142b32;box-shadow:inset 0 0 0 2px #fce6b5,0 2px 4px #02111695;border-color:#b79460}
+#app{width:min(1180px,96vw);margin:0 auto;padding:21px 0 14px}
+header,nav,.h,.shelf,.navrow{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{align-items:flex-start}h1,h2,h3,p{margin:0}h1,h2,h3,.song{font-family:var(--serif);font-weight:700}
+.logo{display:flex;gap:12px;align-items:center;background:linear-gradient(90deg,#051f2cf2,#0d3138d9);border:1px solid #e9cf9d;border-radius:7px;box-shadow:0 4px 20px #07152462,inset 0 0 0 3px #092933,inset 0 0 0 4px #9f8d61;padding:12px 21px 12px 14px}
+.logo svg{width:41px;color:var(--gold)}.logo h1{font-size:clamp(20px,2.5vw,31px);line-height:1.15;letter-spacing:.18em;color:#fff5d7}
+.small,.k,.room,.ticker{font:600 11px/1.45 'Courier New',monospace;letter-spacing:.15em;color:var(--gold)}
+.logo .small{letter-spacing:.38em;line-height:1.55}.room{letter-spacing:.06em;font-size:14px;color:var(--pale);line-height:1.5}
+nav{gap:7px;flex-wrap:wrap;justify-content:flex-end}nav>*{background:#092531ea;border:1px solid #a28a64;padding:8px 14px;border-radius:6px}nav button{font-size:14px}
+.panel,dialog{background:linear-gradient(155deg,#1c4049,#092634 56%,#0b2935);border:1px solid #cca66d;box-shadow:0 12px 30px #05131ec7,inset 0 0 0 4px #07212f,inset 0 0 0 5px #b79b6175;border-radius:13px}
+.lobby{padding:31px 34px 28px;width:min(422px,100%);margin:clamp(90px,20svh,280px) 0 0;position:relative}
+.lobby h2{font-size:29px;letter-spacing:.1em;margin:5px 0 10px;color:#ffedbf}
+.lobby p,.help p{line-height:1.72;font-size:14px;color:#e0e9df}.lobby button{width:100%;min-height:46px}
+.lobby .join{display:grid;grid-template-columns:minmax(100px,1fr) 128px;gap:9px;margin-top:10px}
+.lobby .sep{display:flex;gap:12px;align-items:center;color:#c5bc9e;font-size:12px;margin:15px 0}.sep:before,.sep:after{content:'';height:1px;background:#af976575;flex:1}
+.lobby .links{margin-top:19px}.lobby .links button+button{margin-top:9px}
+#hint{display:none;position:fixed;left:50%;transform:translateX(-50%);top:15px;color:#301e0a;background:#ffedbb;border:2px solid #b76e39;border-radius:8px;box-shadow:0 3px 18px #04161bb5;padding:13px 19px;z-index:10;font-size:14px;max-width:95vw;min-width:min(260px,90vw);text-align:center}
+#hint.on{display:block}dialog{color:var(--pale);padding:28px;width:min(470px,95vw)}dialog::backdrop{background:#00111b9e}.help p{margin:14px 0}.help button{width:100%}
+.desk{margin-top:clamp(94px,calc(100svh - 610px),360px);padding:19px 25px 14px}
+.status{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center;padding:0 0 14px;border-bottom:1px solid #b8975a60}
+.status h2{font-size:19px;letter-spacing:.06em}.status b{font:bold 27px/1.22 Georgia,serif;color:#ffe1a1;font-variant-numeric:tabular-nums;white-space:nowrap}.status strong{font-size:15px;color:var(--mint);padding-left:15px;border-left:1px solid #a38f63a0}
+.board{display:grid;grid-template-columns:minmax(238px,28fr) minmax(370px,49fr) minmax(195px,23fr);gap:16px;margin:17px 0 10px;align-items:stretch}
+.tix{display:grid;grid-template-rows:1fr 1fr;gap:10px}
+.ticket{text-align:left;position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 65px;gap:3px;align-items:center;width:100%;padding:12px 14px;border:1px solid #ceaf76;color:#233936;background:repeating-linear-gradient(133deg,#f9edcb00 0 3px,#9a73280a 3px 4px),linear-gradient(108deg,#fcf2d7,#e7d3a0);box-shadow:inset 0 0 0 4px #faeac6,inset 0 0 0 5px #ab8c4f9f,0 4px 9px #0619258a;letter-spacing:.02em;border-radius:5px}
+.ticket:disabled{opacity:1}.ticket.sel{background:#f9eac0;box-shadow:0 0 0 2px #ffb14b,inset 0 0 0 4px #fcf1d5,inset 0 0 0 6px #a84c37}
+.ticket.unpick{opacity:.8}.ticket .tno{font:700 13px/1.3 'Courier New',monospace;color:#8f3422}
+.ticket .station{font:bold 24px/1.48 var(--serif)}.ticket .sub{font:12px/1.3 'Microsoft YaHei',sans-serif;letter-spacing:0}
+.stamp{border-left:2px dashed #9e8555;padding:4px 0 4px 10px;font:700 12px/1.6 var(--serif);text-align:center;color:#5d4628}
+.stamp b{display:block;line-height:1.25;color:#923321;font-size:26px}.ticket.sel .stamp{color:#963624}.empty{display:grid;place-items:center;border:1px dashed #71877e;color:#9fb5b0;font-family:var(--serif);border-radius:5px}
+.map{background:radial-gradient(ellipse at 50% 36%,#155058,#092a33 74%);border:1px solid #718471;border-radius:7px;padding:10px 11px;box-shadow:inset 0 3px 12px #031725ba;display:flex;flex-direction:column;justify-content:center}
+.map svg{display:block;width:100%;margin:auto}.paddles{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.paddles button{font-size:15px;padding:9px 5px;background:linear-gradient(180deg,#485a5b,#203f43);border-color:#9d9f85;color:#ffe7ae;font-family:var(--serif)}
+.docket{display:flex;flex-direction:column;gap:10px;min-width:0}.docket h3{font-size:21px;color:#ffedbd}.docket p{font-size:13px;line-height:1.55;margin:2px 0;color:#d7e1d8}
+.docket button{width:100%}.docket .h{gap:5px}.stack{margin-top:auto}.stack button+button{margin-top:7px}.ready{color:var(--mint)}.warn{color:#ffc495}
+.ticker{display:flex;border-top:1px solid #b8975a60;padding:11px 0 2px;align-items:center;gap:8px;font:13px/1.5 'Microsoft YaHei',sans-serif;letter-spacing:0;color:#dbc797;flex-wrap:wrap}
+.ticker>span{margin-right:auto;color:#e2e5cf}.signs{display:flex;gap:4px}.signs i{height:6px;flex:1;border-radius:4px;background:#48636a}.signs i.yes{background:#eaca88}.fin{text-align:center;padding:29px 13px}.fin h2{font-size:27px;color:#ffe5a4}.fin p{margin:12px 0}.fin .book{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:17px 0}.fin .book div{background:#062530;padding:8px 14px;border:1px solid #6b806d;border-radius:6px;line-height:1.65}
+@media(min-width:1000px) and (min-height:900px){.desk{margin-top:clamp(180px,calc(100svh - 610px),520px)}}
+@media(max-width:930px){.desk{margin-top:clamp(90px,20svh,220px);padding:20px}.board{grid-template-columns:31fr 51fr;gap:13px}.docket{grid-column:1/-1;display:grid;grid-template-columns:minmax(130px,1fr) minmax(185px,2fr) minmax(140px,1fr);justify-content:space-between;align-items:center}.docket .stack{margin:0}.status{gap:12px}.status h2{font-size:17px}.status strong{font-size:14px}.status b{font-size:23px}.ticket .station{font-size:21px}.lobby{margin-top:22svh}}
+@media(max-width:680px){
+body::before{background-size:cover,auto max(46svh,330px);background-repeat:no-repeat;background-position:center,62% top}
+#app{width:min(97%,540px);padding:10px 0}.logo{padding:8px 10px;gap:6px}.logo svg{width:28px}.logo .small{letter-spacing:.2em;font-size:9px}.logo h1{font-size:19px}
+nav{gap:4px}nav>*{padding:7px 9px}nav button,.room{font-size:12px}.lobby{margin:clamp(142px,28svh,260px) auto 0;padding:26px 23px}.lobby h2{font-size:24px}.lobby p{font-size:14px}
+.desk{margin-top:clamp(90px,17svh,200px);padding:15px 13px 12px}.board{grid-template-columns:1fr;gap:10px;margin:10px 0}.tix{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:8px}.ticket{padding:10px;grid-template-columns:1fr 43px}.ticket .tno{font-size:11px}.ticket .station{font-size:19px}.ticket .sub{font-size:11px}.stamp{padding:3px 0 3px 6px;font-size:11px}.stamp b{font-size:20px}.map{padding:5px 8px 8px}.map svg{max-height:196px}
+.status{grid-template-columns:1fr auto;gap:6px;padding:0 0 9px}.status strong{grid-column:1/-1;grid-row:2;padding:0;border:0}.status h2{font-size:16px}.status b{font-size:20px}.docket{grid-column:auto;display:grid;grid-template-columns:1fr minmax(136px,43%);gap:3px 10px}.docket h3{font-size:17px}.docket p{font-size:12px}.docket .stack{grid-column:2;grid-row:1/3}.docket button{padding:8px 4px;font-size:14px}.ticker{font-size:12px;gap:6px}.ticker>span{width:100%}.ticker .k{display:none}.book{font-size:12px}}
+@media(max-width:385px){.logo svg{display:none}.ticket{grid-template-columns:1fr 36px;padding:10px 8px}.ticket .station{font-size:17px}.ticket .sub{font-size:10px}.stamp b{font-size:19px}.stamp{padding-left:3px}.docket h3{font-size:16px}.room{font-size:11px}nav>*{padding:6px}.logo h1{font-size:17px}}
+@media(max-height:550px) and (orientation:landscape){.desk{margin-top:20px}.lobby{margin-top:20px}}
+#line-alert{position:sticky;z-index:3;top:0;text-align:center;background:#742c20;color:#fff7d9;padding:11px 8px;font-weight:700;font-size:14px}
+.stamp b{white-space:nowrap}
+@media(max-width:680px){.stamp b{font-size:17px}.ticket{grid-template-columns:1fr 46px}.stamp{padding-left:4px}}
+@media(max-width:385px){.stamp b{font-size:15px}.ticket{grid-template-columns:1fr 38px}.stamp{padding-left:2px}}
+</style>
+<body><div id="line-alert" role="alert" hidden>已断开 · 操作暂停，等待本机服务重连</div><dialog id="confirm" class="help"><h2>要离开值班室吗？</h2><p></p><button data-do="stay" class="gold">继续值班</button><button style="margin-top:9px" data-do="leave-ok">确认离桌</button></dialog><main id="app"></main><div role="status" id="hint"></div><dialog id="help" class="help"><h2>八班车，两个岗位</h2><p>① 站长从两张车票中选一列。余下的车次连续两次被跳过，从第二次起每次扣 40 分。</p><p>② 扳道员看金线，把「甲」拨到上半或下半，再由「乙」或「丙」接通目标站。每拨一次扣 12 分。核对后锁闭进路。</p><p>③ 站长核对灯号与终点。进路错误可免费退回，强行放行会拦停并扣 25 分。正确发车得 100 分，完成八班争取 700 分。</p><p>独自练习时兼任两职。两人联机时，站长建房，搭档用六位房号加入。房间只在本机服务运行时有效。</p><button class="gold" id="ok">知道了</button></dialog>
+<script>RULESRC</script><script>APPSRC</script></body></html>
